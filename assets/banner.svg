@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2A5B"/><stop offset="1" stop-color="#0E4D92"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.07"/></pattern></defs>
+<rect width="1280" height="420" fill="url(#g)"/><rect width="1280" height="420" fill="url(#grid)"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect x="70" y="58" width="54" height="54" rx="10" fill="#fff"/><text x="97" y="98" font-size="36" font-weight="800" fill="#0B2A5B" text-anchor="middle">E</text>
+<text x="140" y="98" font-size="42" font-weight="800" fill="#fff">EstiFill</text>
+<text x="72" y="168" font-size="44" font-weight="700" fill="#fff">You set the price.</text>
+<text x="72" y="220" font-size="44" font-weight="700" fill="#9FD0FF">We keep the bid form nonresponsive-proof.</text>
+<text x="72" y="272" font-size="21" fill="#D6E9FF">Blank municipal PDF in → free Excel template → price it → clean submission PDF out.</text>
+<g font-size="17" font-weight="700">
+<rect x="72" y="306" width="150" height="40" rx="20" fill="#16A34A"/><text x="147" y="332" fill="#fff" text-anchor="middle">ZERO AI</text>
+<rect x="238" y="306" width="230" height="40" rx="20" fill="#ffffff" fill-opacity="0.16"/><text x="353" y="332" fill="#fff" text-anchor="middle">0 KB BID STORAGE</text>
+<rect x="484" y="306" width="250" height="40" rx="20" fill="#ffffff" fill-opacity="0.16"/><text x="609" y="332" fill="#fff" text-anchor="middle">EXACT CENT-LEVEL MATH</text>
+</g>
+<g transform="translate(900,60)"><rect width="310" height="300" rx="14" fill="#fff"/>
+<text x="24" y="42" font-size="17" font-weight="800" fill="#0B2A5B">BID SCHEDULE</text>
+<g font-size="14" fill="#334155"><text x="24" y="82">1 · Mobilization</text><text x="24" y="116">5 · Surface &amp; Line Track</text><text x="24" y="150">9 · Full Depth Crossing</text></g>
+<g font-size="14" font-weight="700" fill="#0E4D92"><text x="286" y="82" text-anchor="end">$85,000.00</text><text x="286" y="116" text-anchor="end">$145,288.50</text><text x="286" y="150" text-anchor="end">$75,520.00</text></g>
+<line x1="24" y1="176" x2="286" y2="176" stroke="#CBD5E1"/>
+<g font-size="14" fill="#334155"><text x="24" y="206">Subtotal</text><text x="24" y="234">WA Sales Tax (7.7%)</text></g>
+<g font-size="14" font-weight="700" fill="#0B2A5B"><text x="286" y="206" text-anchor="end">$1,612,638.00</text><text x="286" y="234" text-anchor="end">$124,173.13</text></g>
+<rect x="24" y="252" width="262" height="34" rx="8" fill="#E8F5E9"/><text x="155" y="275" font-size="15" font-weight="800" fill="#15803D" text-anchor="middle">✓ AUDIT PASSED · $1,736,811.13</text></g>
+</g></svg>
