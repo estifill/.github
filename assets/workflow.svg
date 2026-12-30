@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="230" viewBox="0 0 1280 230">
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle">
+<g><rect x="20" y="30" width="270" height="170" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/><text x="155" y="84" font-size="34">📄</text><text x="155" y="126" font-size="20" font-weight="800" fill="#0B2A5B">1 · Blank PDF in</text><text x="155" y="156" font-size="15" fill="#475569">Agency non-fillable</text><text x="155" y="178" font-size="15" fill="#475569">bid schedule</text></g>
+<text x="312" y="125" font-size="30" fill="#94A3B8">→</text>
+<g><rect x="340" y="30" width="270" height="170" rx="16" fill="#F0FDF4" stroke="#BBF7D0"/><text x="475" y="84" font-size="34">📊</text><text x="475" y="126" font-size="20" font-weight="800" fill="#14532D">2 · Excel template</text><text x="475" y="156" font-size="15" fill="#475569">FREE · line items, units,</text><text x="475" y="178" font-size="15" fill="#475569">quantities extracted</text></g>
+<text x="632" y="125" font-size="30" fill="#94A3B8">→</text>
+<g><rect x="660" y="30" width="270" height="170" rx="16" fill="#FFFBEB" stroke="#FDE68A"/><text x="795" y="84" font-size="34">✏️</text><text x="795" y="126" font-size="20" font-weight="800" fill="#78350F">3 · Price in Excel</text><text x="795" y="156" font-size="15" fill="#475569">HeavyBid / B2W exports</text><text x="795" y="178" font-size="15" fill="#475569">welcome</text></g>
+<text x="952" y="125" font-size="30" fill="#94A3B8">→</text>
+<g><rect x="980" y="30" width="280" height="170" rx="16" fill="#0B2A5B"/><text x="1120" y="84" font-size="34">✅</text><text x="1120" y="126" font-size="20" font-weight="800" fill="#fff">4 · Clean PDF out</text><text x="1120" y="156" font-size="15" fill="#BFDBFE">Math verified to the cent,</text><text x="1120" y="178" font-size="15" fill="#BFDBFE">original layout intact</text></g>
+</g></svg>
